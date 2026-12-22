@@ -160,6 +160,24 @@ Detailed measurements, evaluation observations and implementation limitations ar
 - What are the consequences of driving without a valid licence?
 - What is the difference between first and repeat offence penalties?
 
+## Application Showcase
+
+### Application Interface
+
+ChalanCheck provides a Streamlit-based interface with two interaction modes: Legal Q&A (RAG) and AI Agent.
+
+<div align="center">
+  <img src="docs/homepage.png" alt="ChalanCheck application homepage" width="100%"/>
+</div>
+
+### RAG-Based Legal Question Answering
+
+A Section 185 query demonstrates an AI-generated legal explanation with inline source citations.
+
+<div align="center">
+  <img src="docs/rag-response.png" alt="ChalanCheck RAG response to a Section 185 question" width="100%"/>
+</div>
+
 ## Getting Started
 
 ### Prerequisites
