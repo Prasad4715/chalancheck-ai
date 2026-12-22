@@ -15,7 +15,7 @@ An end-to-end Generative AI application combining Retrieval-Augmented Generation
 [![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)](#technology-stack)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](#technology-stack)
 
-[![ChalanCheck CI](https://github.com/Prasad4715/Sanjivani-GenAI-Training-Examate/actions/workflows/ci.yml/badge.svg)](https://github.com/Prasad4715/Sanjivani-GenAI-Training-Examate/actions/workflows/ci.yml)
+[![ChalanCheck CI](https://github.com/Prasad4715/chalancheck-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Prasad4715/chalancheck-ai/actions/workflows/ci.yml)
 
 **[Live Application](https://chalancheck-ui.onrender.com) · [API Documentation](https://chalancheck-api.onrender.com/docs) · [API Health](https://chalancheck-api.onrender.com/health) · [Technical Documentation](docs/technical-details.md)**
 
@@ -149,7 +149,7 @@ Detailed measurements, evaluation observations and implementation limitations ar
 | FastAPI Backend | [Backend Service](https://chalancheck-api.onrender.com) |
 | Interactive API Documentation | [Swagger UI](https://chalancheck-api.onrender.com/docs) |
 | API Health Check | [Health Endpoint](https://chalancheck-api.onrender.com/health) |
-| CI Pipeline | [GitHub Actions](https://github.com/Prasad4715/Sanjivani-GenAI-Training-Examate/actions/workflows/ci.yml) |
+| CI Pipeline | [GitHub Actions](https://github.com/Prasad4715/chalancheck-ai/actions/workflows/ci.yml) |
 
 > Render free-tier services may experience cold-start delays after inactivity.
 
@@ -190,8 +190,8 @@ A Section 185 query demonstrates an AI-generated legal explanation with inline s
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Prasad4715/Sanjivani-GenAI-Training-Examate.git
-cd Sanjivani-GenAI-Training-Examate
+git clone https://github.com/Prasad4715/chalancheck-ai.git
+cd chalancheck-ai
 ```
 
 ### 2. Create a Virtual Environment
@@ -328,7 +328,7 @@ The GitHub Actions pipeline performs:
 - Pytest automated testing
 - Docker image build validation
 
-[View CI Workflow](https://github.com/Prasad4715/Sanjivani-GenAI-Training-Examate/actions/workflows/ci.yml)
+[View CI Workflow](https://github.com/Prasad4715/chalancheck-ai/actions/workflows/ci.yml)
 
 ## Engineering and Reliability
 
